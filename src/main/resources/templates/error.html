@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" th:href="@{/proxy/8080/css/bootstrap.min.css}">
+      <title>Error</title>
+      <style>
+         body {
+         background: #f5f6fa;
+         }
+         .error-card {
+         max-width: 450px;
+         padding: 40px 30px;
+         border-radius: 16px;
+         background: #fff;
+         box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+         text-align: center;
+         }
+         .error-title {
+         font-size: 2.2rem;
+         font-weight: 700;
+         margin-bottom: 10px;
+         color: #dc3545;
+         }
+         .error-text {
+         font-size: 1.1rem;
+         margin-bottom: 25px;
+         color: #555;
+         }
+         .home-btn {
+         font-weight: 600;
+         padding: 10px 22px;
+         border-radius: 8px;
+         }
+      </style>
+   </head>
+   <body>
+      <div class="container d-flex justify-content-center align-items-center" style="height: 100vh;">
+         <div class="error-card">
+            <div class="error-title">Oops!</div>
+            <div class="error-text">
+               Something went wrong.  
+               Please try again later.
+            </div>
+            <a th:href="@{/home}" class="btn btn-primary home-btn">
+            Back to Home
+            </a>
+         </div>
+      </div>
+   </body>
+</html>
